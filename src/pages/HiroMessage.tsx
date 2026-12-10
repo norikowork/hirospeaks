@@ -637,9 +637,12 @@ const HiroMessage = () => {
                 {(() => {
                   const imageMap: Record<number, string> = {
     73: '/content/12022026.jpeg',
+    72: '/content/blog72.jpeg',
     71: '/content/11242026.jpeg',
     70: '/content/11182026_card.jpeg',
     69: '/content/11172026.jpeg',
+    68: '/content/blog68.jpeg',
+    67: '/content/blog67.jpeg',
     66: '/content/11132026.jpeg',
     65: '/content/11112026_b.jpeg',
     64: '/content/11102026.jpeg',
@@ -648,6 +651,7 @@ const HiroMessage = () => {
     53: '/content/09252026.svg',
       61: '/content/09102026.jpeg',
       62: '/content/09082026.jpeg',
+     60: '/content/blog60.jpeg',
      59: '/content/09142026.jpeg',
      58: '/content/09162026.jpeg',
      57: '/content/09182026.jpeg',
@@ -670,6 +674,11 @@ const HiroMessage = () => {
                     39: '/content/10252026.jpeg',
                     40: '/content/10232026_b.jpeg',
                     41: '/content/10212026.jpeg',
+                    8: '/content/blog8.jpeg',
+                    7: '/content/blog7.jpeg',
+                    6: '/content/blog6.jpeg',
+                    5: '/content/blog5.jpeg',
+                    4: '/content/blog4.jpeg',
                     35: '/content/1783896502700.jpeg',
                     34: '/content/1783330165201.jpeg',
                     33: '/content/1783417322436.jpeg',
@@ -708,7 +717,7 @@ const HiroMessage = () => {
                         <img 
                           src={imagePath} 
                           alt={message.title}
-                          className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+                          className={`w-full h-full ${[65, 71].includes(message.id) ? 'object-contain bg-white' : 'object-cover'} transition-transform duration-300 group-hover:scale-105`}
                         />
                       </Link>
                     );

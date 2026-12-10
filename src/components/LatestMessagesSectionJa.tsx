@@ -208,7 +208,7 @@ const LatestMessagesSectionJa = () => {
                 <img
                   src={imageMap[message.id]}
                   alt={message.title}
-                  className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+                  className={`w-full h-full ${[65, 71].includes(message.id) ? 'object-contain bg-white' : 'object-cover'} transition-transform duration-300 group-hover:scale-105`}
                 />
                 ) : (
                 <div className="w-full h-full bg-navy flex items-center justify-center">
