@@ -5,6 +5,7 @@ export interface MediaItemJa {
   title: string;
   outlet?: string;
   alsoOn?: string[];
+  imageAlt?: string;
 }
 
 export const countryJa: Record<string, string> = {
@@ -23,6 +24,13 @@ export const countryJa: Record<string, string> = {
 };
 
 export const mediaItemsJa: Record<string, MediaItemJa> = {
+  // ── 2026年12月 ──
+  R115: {
+    outlet: '月刊PHP 2027年1月号',
+    title: '「ヒューマン・ドキュメント」で、Hiroのこれまでの人生と挑戦が紹介されました。',
+    imageAlt: '月刊PHP 2027年1月号の表紙',
+  },
+
   // ── 2026年11月 ──
   R114: { outlet: 'KTLA 5（ロサンゼルス）', title: '動画：単独無寄港での太平洋横断に向けて準備を進めるHiroを、ロサンゼルスのテレビ局が取材しました。' },
   R049: { outlet: 'KAB 熊本朝日放送', title: '熊本県知事との面会と、2028年に予定する単独横断について報じました。' },

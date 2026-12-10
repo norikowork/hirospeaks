@@ -145,6 +145,16 @@ const MediaCard = ({ item, lang, t }: { item: MediaItem; lang: Lang; t: Text }) 
           )}
         </div>
 
+        {item.image && (
+          // On phones the cover sits under the text so the text column stays wide enough
+          <img
+            src={item.image}
+            alt={ja?.imageAlt ?? item.imageAlt ?? ''}
+            loading="lazy"
+            className="sm:hidden mt-4 w-28 h-auto rounded shadow-sm"
+          />
+        )}
+
         {open && item.alsoOn && (
           <ul className="mt-4 pt-4 border-t border-navy/10 space-y-2">
             {item.alsoOn.map((link, i) => (
@@ -164,6 +174,17 @@ const MediaCard = ({ item, lang, t }: { item: MediaItem; lang: Lang; t: Text }) 
           </ul>
         )}
       </div>
+
+      {item.image && (
+        <div className="hidden sm:block flex-shrink-0 w-32 p-4 pl-0">
+          <img
+            src={item.image}
+            alt={ja?.imageAlt ?? item.imageAlt ?? ''}
+            loading="lazy"
+            className="w-full h-auto rounded shadow-sm"
+          />
+        </div>
+      )}
     </article>
   );
 };

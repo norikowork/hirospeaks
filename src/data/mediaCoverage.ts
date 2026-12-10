@@ -20,9 +20,20 @@ export interface MediaItem {
   url: string;
   format?: 'video' | 'audio';
   alsoOn?: MediaLink[];
+  /** Optional cover/thumbnail shown in the card (e.g. a magazine cover). */
+  image?: string;
+  imageAlt?: string;
 }
 
 export const mediaItems: MediaItem[] = [
+  // ── December 2026 ──
+  {
+    ref: 'R115', date: '2026-12-10', outlet: 'PHP Magazine (January 2027 issue)', country: 'Japan', kind: 'news',
+    title: 'The monthly magazine PHP features Hiro’s life and challenges in its “Human Document” section.',
+    url: 'https://www.php.co.jp/magazine/php/',
+    image: '/content/11944.jpg',
+    imageAlt: 'Cover of PHP magazine, January 2027 issue',
+  },
   // ── November 2026 ──
   {
     ref: 'R114', date: '2026-11-14', outlet: 'KTLA 5', country: 'United States', kind: 'news', format: 'video',
