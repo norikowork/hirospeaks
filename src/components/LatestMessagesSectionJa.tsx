@@ -2,6 +2,15 @@ import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 
 const messages = [
+  { id: 73, title: "感謝のリーダーシップ Vol.27", date: "2026-12-02" },
+  { id: 72, title: "太平洋からの学び #55", date: "2026-12-01" },
+  { id: 71, title: "現代のリーダーのための日本の知恵 #17", date: "2026-11-24" },
+  { id: 70, title: "世界経済フォーラム「Meet the Leader」に出演しました", date: "2026-11-18" },
+  { id: 69, title: "太平洋からの学び #54", date: "2026-11-17" },
+  { id: 68, title: "フォロワー5,000人。5,000の感謝", date: "2026-11-16" },
+  { id: 67, title: "ロサンゼルスのKTLAニュースで紹介されました", date: "2026-11-16" },
+  { id: 66, title: "感謝のリーダーシップ Vol.26", date: "2026-11-13" },
+  { id: 65, title: "現代のリーダーのための日本の知恵 #16", date: "2026-11-11" },
   { id: 64, title: "太平洋からの学び #53", date: "2026-11-10" },
   { id: 63, title: "熊本県知事を表敬訪問しました", date: "2026-11-11" },
   { id: 62, title: "現代のリーダーのための日本の知恵 #7", date: "2026-09-08" },
@@ -102,6 +111,12 @@ const messages = [
 ];
 
 const imageMap: Record<number, string> = {
+    73: '/content/12022026.jpeg',
+    71: '/content/11242026.jpeg',
+    70: '/content/11182026_card.jpeg',
+    69: '/content/11172026.jpeg',
+    66: '/content/11132026.jpeg',
+    65: '/content/11112026_b.jpeg',
     64: '/content/11102026.jpeg',
     63: '/content/11112026.jpg',
     42: '/content/10182026.jpeg',

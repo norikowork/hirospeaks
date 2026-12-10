@@ -2,6 +2,15 @@ import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 
 const messages = [
+  { id: 73, title: "Arigatofulness for Leaders #27", date: "2026-12-02" },
+  { id: 72, title: "Lessons from the Pacific #55", date: "2026-12-01" },
+  { id: 71, title: "Japanese Wisdom for Modern Leaders #17", date: "2026-11-24" },
+  { id: 70, title: "World Economic Forum: Meet the Leader", date: "2026-11-18" },
+  { id: 69, title: "Lessons from the Pacific #54", date: "2026-11-17" },
+  { id: 68, title: "5,000 Followers. 5,000 Reasons to Be Grateful.", date: "2026-11-16" },
+  { id: 67, title: "Featured on KTLA News in Los Angeles", date: "2026-11-16" },
+  { id: 66, title: "Arigatofulness for Leaders #26", date: "2026-11-13" },
+  { id: 65, title: "Japanese Wisdom for Modern Leaders #16", date: "2026-11-11" },
   { id: 64, title: "Lessons from the Pacific #53", date: "2026-11-10" },
   { id: 63, title: "Courtesy Visit to the Governor of Kumamoto Prefecture", date: "2026-11-11" },
   { id: 62, title: "Japanese Wisdom for Modern Leaders #7", date: "2026-09-08" },
@@ -102,6 +111,12 @@ const messages = [
 ];
 
 const imageMap: Record<number, string> = {
+    73: '/content/12022026.jpeg',
+    71: '/content/11242026.jpeg',
+    70: '/content/11182026_card.jpeg',
+    69: '/content/11172026.jpeg',
+    66: '/content/11132026.jpeg',
+    65: '/content/11112026_b.jpeg',
     64: '/content/11102026.jpeg',
     63: '/content/11112026.jpg',
     42: '/content/10182026.jpeg',

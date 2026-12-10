@@ -9,6 +9,69 @@ import { Button } from '../components/ui/button';
 // Sample blog data - this will be replaced with database content later
 const messages = [
   {
+    id: 73,
+    title: "Arigatofulness for Leaders #27",
+    excerpt: "Every Friday I host a free Arigatofulness meditation on Zoom. Thirty minutes that seem unproductive may enrich your life.",
+    date: "2026-12-02",
+    category: ["Leadership","Arigato"]
+  },
+  {
+    id: 72,
+    title: "Lessons from the Pacific #55",
+    excerpt: "On our Pacific crossing we carried backups for critical systems. True efficiency does not mean eliminating every safety margin.",
+    date: "2026-12-01",
+    category: ["Leadership","Resilience"]
+  },
+  {
+    id: 71,
+    title: "Japanese Wisdom for Modern Leaders #17",
+    excerpt: "Michi Nakaba means still partway along the journey. True leadership is never losing the willingness to learn.",
+    date: "2026-11-24",
+    category: ["Leadership","Personal Journey"]
+  },
+  {
+    id: 70,
+    title: "World Economic Forum: Meet the Leader",
+    excerpt: "On the World Economic Forum Meet the Leader podcast, Doug Smith and I share what the ocean taught us about facing fear.",
+    date: "2026-11-18",
+    category: ["Leadership","Resilience","Keynote Speaker"]
+  },
+  {
+    id: 69,
+    title: "Lessons from the Pacific #54",
+    excerpt: "The ocean does not listen to excuses. I chose not to let blindness or a whale collision become a reason to stop.",
+    date: "2026-11-17",
+    category: ["Leadership","Resilience","Personal Journey"]
+  },
+  {
+    id: 68,
+    title: "5,000 Followers. 5,000 Reasons to Be Grateful.",
+    excerpt: "I reached 5,000 followers on LinkedIn. This milestone is not about the number, but about the people behind it.",
+    date: "2026-11-16",
+    category: ["Arigato","Personal Journey"]
+  },
+  {
+    id: 67,
+    title: "Featured on KTLA News in Los Angeles",
+    excerpt: "KTLA television news in Los Angeles featured my story. Three principles guide me when the path ahead is unclear: trust, courage, and gratitude.",
+    date: "2026-11-16",
+    category: ["Leadership","Keynote Speaker","Resilience"]
+  },
+  {
+    id: 66,
+    title: "Arigatofulness for Leaders #26",
+    excerpt: "Mr. Mori, whom I met on LinkedIn, turned his inspiration into action and organized an event for nearly 60 leaders.",
+    date: "2026-11-13",
+    category: ["Leadership","Arigato","Keynote Speaker"]
+  },
+  {
+    id: 65,
+    title: "Japanese Wisdom for Modern Leaders #16",
+    excerpt: "Meeting the legendary sailor Kenichi Horie reminded me of Fueki Ryuko: leaders must know what to preserve and what to change.",
+    date: "2026-11-11",
+    category: ["Leadership","Personal Journey"]
+  },
+  {
     id: 64,
     title: "Lessons from the Pacific #53",
     excerpt: "Our team postponed my solo nonstop Pacific crossing from 2027 to 2028. Letting go of my own timeline taught me that leadership protects the mission, not the plan.",
@@ -573,6 +636,12 @@ const HiroMessage = () => {
                 {/* Article Image */}
                 {(() => {
                   const imageMap: Record<number, string> = {
+    73: '/content/12022026.jpeg',
+    71: '/content/11242026.jpeg',
+    70: '/content/11182026_card.jpeg',
+    69: '/content/11172026.jpeg',
+    66: '/content/11132026.jpeg',
+    65: '/content/11112026_b.jpeg',
     64: '/content/11102026.jpeg',
     63: '/content/11112026.jpg',
     42: '/content/10182026.jpeg',
